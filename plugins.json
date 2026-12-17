@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-b47b3c05537c5178771d435f3779cf649940a780b6858ff18e3fe560e783f092",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mestan2621/pevek-eklentileri",
+        "fileSize": 331825,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mestan2621"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/mestan2621/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    }
+]
